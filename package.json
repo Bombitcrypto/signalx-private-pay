@@ -1,0 +1,26 @@
+{
+  "name": "signalx-private-pay",
+  "version": "1.0.0",
+  "description": "SignalX Private Pay — AnomaPay shielded payments on BNB Chain in plain English: passkey Pay Address, payment links and QR, split bills, gifts and creator payouts. Real SDK, honest limits.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://sxpay.vercel.app",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "smoke:node": "node scripts/smoke-node.mjs"
+  },
+  "dependencies": {
+    "@anomaorg/anoma-app-sdk": "^2.0.1",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/qrcode": "^1.5.5",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  }
+}
